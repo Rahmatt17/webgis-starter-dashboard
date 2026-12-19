@@ -19,7 +19,7 @@ const PENGATURAN = {
   berkasBatas: 'data/banjir-jabar-2024.geojson',        // garis batas wilayah, hanya sebagai latar
   kolomPengenal: 'kode_kab',
   kolomNama: 'nama',
-  kolomKategori: 'Kategori_wilayah',
+  kolomKategori: 'jenis_wilayah',
   kolomNilai: 'kejadian_banjir',       // angka yang dijumlahkan dan menentukan ukuran lingkaran
   kolomNilaiKedua: 'terdampak_banjir', // angka kedua, hanya ditampilkan
   labelNilai: 'Kejadian banjir',
@@ -213,7 +213,7 @@ function gambarGrafik(fitur) {
   const warna = label.map(warnaUntuk);
   if (!grafik) {
     grafik = new Chart(document.getElementById('grafik'), {
-      type: 'bar',
+      type: 'pie',
       data: { labels: label, datasets: [{ label: PENGATURAN.labelNilai, data: nilai, backgroundColor: warna }] },
       options: {
         indexAxis: 'y', maintainAspectRatio: false,
