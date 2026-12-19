@@ -1,8 +1,8 @@
 /* Warna dan ukuran dasar. Ubah di sini agar seluruh halaman ikut berubah. */
 :root {
-  --warna-utama: #0b5d4f;
-  --warna-latar: #f5f7f6;
-  --warna-teks: #1c2b27;
+  --warna-utama: #0b6be0;
+  --warna-latar: #071982;
+  --warna-teks: #08691f;
   --warna-garis: #d5ddd9;
 }
 * { box-sizing: border-box; }
