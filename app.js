@@ -19,7 +19,7 @@ const PENGATURAN = {
   berkasBatas: 'data/banjir-jabar-2024.geojson',        // garis batas wilayah, hanya sebagai latar
   kolomPengenal: 'kode_kab',
   kolomNama: 'nama',
-  kolomKategori: 'jenis_wilayah',
+  kolomKategori: 'Kategori_wilayah',
   kolomNilai: 'kejadian_banjir',       // angka yang dijumlahkan dan menentukan ukuran lingkaran
   kolomNilaiKedua: 'terdampak_banjir', // angka kedua, hanya ditampilkan
   labelNilai: 'Kejadian banjir',
